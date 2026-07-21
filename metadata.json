@@ -1,0 +1,6 @@
+{
+  "name": "TrustLens AI",
+  "description": "An AI-powered trust scanner and fraud detection platform that analyzes messages, emails, URLs, job offers, QR codes, and screenshots to protect users from scams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
